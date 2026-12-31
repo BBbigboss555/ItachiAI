@@ -1,0 +1,6 @@
+# Copy this file to local.properties and fill in your local SDK path and optional Picovoice key.
+# NEVER commit local.properties to version control.
+sdk.dir=/opt/android-sdk
+# Optional: Picovoice Console AccessKey for real Porcupine wake-word detection.
+# Place your custom trained hey_itachi.ppn file inside app/src/main/assets/
+# PICOVOICE_ACCESS_KEY=your_picovoice_access_key_here

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ITACHI AI</string>
+    <string name="notification_channel_service">ITACHI Background Listening</string>
+    <string name="notification_channel_service_desc">Persistent control notification for active or paused voice listening.</string>
+    <string name="notification_channel_recovery">ITACHI Resume Prompt</string>
+    <string name="notification_channel_recovery_desc">Prompts you to resume listening after a device reboot when Android restricts automatic microphone start.</string>
+    <string name="notification_action_start">Start</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_open">Open</string>
+    <string name="boot_resume_title">ITACHI AI is ready</string>
+    <string name="boot_resume_text">Android restricts automatic microphone start after reboot. Tap to resume \"Hey Itachi\" listening.</string>
+</resources>
